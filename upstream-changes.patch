@@ -1,0 +1,403 @@
+diff --git a/go.mod b/go.mod
+index 9a40d57..86e9240 100644
+--- a/go.mod
++++ b/go.mod
+@@ -6,7 +6,6 @@ toolchain go1.27.4
+ 
+ require (
+ 	github.com/shirou/gopsutil/v3 v3.24.5
+-	github.com/showwin/speedtest-go v1.8.3
+ 	go.einride.tech/pid v0.2.0
+ 	golang.org/x/crypto v0.59.0
+ 	golang.org/x/sys v0.50.0
+diff --git a/go.sum b/go.sum
+index 056b287..37ea18b 100644
+--- a/go.sum
++++ b/go.sum
+@@ -17,8 +17,6 @@ github.com/shoenig/go-m1cpu v0.1.6 h1:nxdKQNcEB6vzgA2E2bvzKIYRuNj7XNJ4S/aRSwKzFt
+ github.com/shoenig/go-m1cpu v0.1.6/go.mod h1:1JJMcUBvfNwpq05QDQVAnx3gUHr9IYF7GNg9SUEw2VQ=
+ github.com/shoenig/test v0.6.4 h1:kVTaSd7WLz5WZ2IaoM0RSzRsUD+m8wRR+5qvntpn4LU=
+ github.com/shoenig/test v0.6.4/go.mod h1:byHiCGXqrVaflBLAMq/srcZIHynQPQgeyvkvXnjqq0k=
+-github.com/showwin/speedtest-go v1.8.3 h1:x988hyZFsa5V1EEwox84niAji632uxBTk8Clsc1itF8=
+-github.com/showwin/speedtest-go v1.8.3/go.mod h1:N4bn2lgNNWmfJyC1AIHD4T5wYhU+9D21OfacVhJsxiU=
+ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
+ github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
+ github.com/tklauser/go-sysconf v0.3.16 h1:frioLaCQSsF5Cy1jgRBrzr6t502KIIwQ0MArYICU0nA=
+@@ -29,22 +27,10 @@ github.com/yusufpapurcu/wmi v1.2.4 h1:zFUKzehAFReQwLys1b/iSMl+JQGSCSjtVqQn9bBrPo
+ github.com/yusufpapurcu/wmi v1.2.4/go.mod h1:SBZ9tNy3G9/m5Oi98Zks0QjeHVDvuK0qfxQmPyzfmi0=
+ go.einride.tech/pid v0.2.0 h1:CbU71A9aL9k6Qgpqb+4fZlC0UHL/2Ru0yi5KRTq3r4s=
+ go.einride.tech/pid v0.2.0/go.mod h1:2GPYmvAwVU5zQpX7Sv5OoEOot4vUjV82s1ENR0nkq1Y=
+-golang.org/x/crypto v0.56.0 h1:GUh5Ii4J5jtcseSMiRqr1jXCNHoxjeV9Fmekc2oLy6Y=
+-golang.org/x/crypto v0.56.0/go.mod h1:OMW5y6CY9l38uPLmxU6l6pwcXp1obtLo3e6gT7gQR2I=
+-golang.org/x/crypto v0.57.0 h1:3ZVCjf8Ggz7zneR/EHRVx68Ctf+2pmIMP2UFhh9cC6M=
+-golang.org/x/crypto v0.57.0/go.mod h1:Fdz0i5U6CoizGwLda9DttjSk6qlZo25zYNtR+ycvuZA=
+-golang.org/x/crypto v0.58.0 h1:COkYLr4k7nDI4r6QtMML2AfzeIswWHAJthLS6K/M/54=
+-golang.org/x/crypto v0.58.0/go.mod h1:Xh+kl5A+M0gMiWDytH2Hhr5Z7WbNCpv/eB/EFgfSk+w=
+ golang.org/x/crypto v0.59.0 h1:xS2jhqYbzNrpvkWP2YTDf4TJwBy3ykR03i8vFDxEc7c=
+ golang.org/x/crypto v0.59.0/go.mod h1:veDyUwATGs3c+vN3VfTbzViMGXeTBk3WyhBOkn+F/4U=
+ golang.org/x/sys v0.0.0-20190916202348-b4ddaad3f8a3/go.mod h1:h1NjWce9XRLGQEsW7wpKNCjG9DtNlClVuFLEZdDNbEs=
+ golang.org/x/sys v0.0.0-20201204225414-ed752295db88/go.mod h1:h1NjWce9XRLGQEsW7wpKNCjG9DtNlClVuFLEZdDNbEs=
+-golang.org/x/sys v0.47.0 h1:o7XGOvZQCADBQQ4Y7VNq2dRWQR7JmOUW8Kxx4ZsNgWs=
+-golang.org/x/sys v0.47.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
+-golang.org/x/sys v0.48.0 h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=
+-golang.org/x/sys v0.48.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+-golang.org/x/sys v0.49.0 h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA=
+-golang.org/x/sys v0.49.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+ golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
+ golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+ golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
+diff --git a/main.go b/main.go
+index f27111f..c1677d1 100644
+--- a/main.go
++++ b/main.go
+@@ -3,84 +3,62 @@ package main
+ import (
+ 	"flag"
+ 	"fmt"
+-	"runtime"
+-	"time"
+-
+ 	"github.com/layou233/neveridle/controller"
+ 	"github.com/layou233/neveridle/waste"
++	"math"
++	"os"
++	"os/signal"
++	"runtime"
++	"syscall"
+ )
+ 
+-const Version = "0.2.4"
+-
+-var (
+-	FlagCPUPercent             = flag.Float64("cp", 0, "Percent of CPU waste")
+-	FlagCPU                    = flag.Duration("c", 0, "Interval for CPU waste")
+-	FlagMemory                 = flag.Int("m", 0, "GiB of memory waste")
+-	FlagNetwork                = flag.Duration("n", 0, "Interval for network speed test")
+-	FlagNetworkConnectionCount = flag.Int("t", 10, "Set concurrent connections for network speed test")
+-	FlagPriority               = flag.Int("p", 666, "Set process priority value")
+-)
++const Version = "0.2.4-hardened.1"
+ 
++func validate(cp float64, memory int, periodic, network bool) error {
++	if periodic || network {
++		return fmt.Errorf("periodic CPU and network tests are disabled")
++	}
++	if math.IsNaN(cp) || math.IsInf(cp, 0) || cp < 0 || cp > 0.5 {
++		return fmt.Errorf("cp must be between 0 and 0.5")
++	}
++	if memory < 0 || memory > 3 {
++		return fmt.Errorf("m must be an integer between 0 and 3 GiB")
++	}
++	if cp == 0 && memory == 0 {
++		return fmt.Errorf("no workload selected")
++	}
++	return nil
++}
+ func main() {
+-	fmt.Println("NeverIdle", Version, "- Getting worse from here.")
+-	fmt.Println("Platform:", runtime.GOOS, ",", runtime.GOARCH, ",", runtime.Version())
+-	fmt.Println("GitHub: https://github.com/layou233/NeverIdle")
+-
++	cp := flag.Float64("cp", 0.15, "target total host CPU fraction; not a performance guarantee")
++	mem := flag.Int("m", 3, "fixed resident allocation in GiB; never released dynamically")
++	periodic := flag.Duration("c", 0, "disabled compatibility option")
++	network := flag.Duration("n", 0, "disabled compatibility option")
++	version := flag.Bool("version", false, "print build version")
+ 	flag.Parse()
+-	nothingEnabled := true
+-
+-	if *FlagPriority == 666 {
+-		fmt.Println("[PRIORITY] Use the worst priority by default.")
+-		controller.SetWorstPriority()
+-	} else {
+-		err := controller.SetPriority(*FlagPriority)
+-		if err != nil {
+-			fmt.Println("[PRIORITY] Error when set priority:", err)
+-		}
++	if *version {
++		fmt.Println(Version, runtime.Version(), runtime.GOARCH)
++		return
+ 	}
+-
+-	if *FlagMemory != 0 {
+-		nothingEnabled = false
+-		fmt.Println("====================")
+-		fmt.Println("Starting memory wasting of", *FlagMemory, "GiB")
+-		go waste.Memory(*FlagMemory)
+-		runtime.Gosched()
+-		fmt.Println("====================")
++	if flag.NArg() != 0 {
++		fmt.Fprintln(os.Stderr, "unexpected positional arguments")
++		os.Exit(2)
+ 	}
+-
+-	if *FlagCPU != 0 {
+-		nothingEnabled = false
+-		fmt.Println("====================")
+-		fmt.Println("Starting CPU wasting with interval", *FlagCPU)
+-		go waste.CPU(*FlagCPU)
+-		runtime.Gosched()
+-		fmt.Println("====================")
+-	} else if *FlagCPUPercent != 0 {
+-		nothingEnabled = false
+-		fmt.Println("====================")
+-		fmt.Println("Starting CPU wasting with percent", *FlagCPUPercent)
+-		waste.CPUPercent(*FlagCPUPercent)
+-		runtime.Gosched()
+-		fmt.Println("====================")
++	if err := validate(*cp, *mem, *periodic != 0, *network != 0); err != nil {
++		fmt.Fprintln(os.Stderr, err)
++		os.Exit(2)
+ 	}
+-
+-	if *FlagNetwork != 0 {
+-		nothingEnabled = false
+-		fmt.Println("====================")
+-		fmt.Println("Starting network speed testing with interval", *FlagNetwork)
+-		go waste.Network(*FlagNetwork, *FlagNetworkConnectionCount)
+-		runtime.Gosched()
+-		fmt.Println("====================")
++	controller.SetWorstPriority()
++	fmt.Printf("NeverIdle %s: CPU target=%.2f; fixed memory=%d GiB; networking disabled\n", Version, *cp, *mem)
++	stop := make(chan os.Signal, 1)
++	signal.Notify(stop, syscall.SIGINT, syscall.SIGTERM)
++	if *mem > 0 {
++		waste.Memory(*mem)
++		fmt.Println("Fixed memory allocation ready")
+ 	}
+-
+-	if nothingEnabled {
+-		flag.PrintDefaults()
+-	} else {
+-		// fatal error: all goroutines are asleep - deadlock!
+-		// select {} // fall asleep
+-
+-		for {
+-			time.Sleep(24 * time.Hour)
+-		}
++	if *cp > 0 {
++		waste.CPUPercent(*cp)
+ 	}
++	<-stop
++	fmt.Println("Stopping; allocated memory is returned on process exit")
+ }
+diff --git a/waste/cpu.go b/waste/cpu.go
+index 5c3bd18..98469f3 100644
+--- a/waste/cpu.go
++++ b/waste/cpu.go
+@@ -1,45 +1,3 @@
+ package waste
+-
+-import (
+-	"fmt"
+-	"math/rand"
+-	"time"
+-
+-	"golang.org/x/crypto/chacha20"
+-)
+-
+-func CPU(interval time.Duration) {
+-	var buffer []byte
+-	if len(Buffers) > 0 {
+-		buffer = Buffers[0].B[:4*MiB]
+-	} else {
+-		buffer = make([]byte, 4*MiB)
+-	}
+-	rand.Read(buffer)
+-
+-	// construct XChaCha20 stream cipher
+-	cipher, err := chacha20.NewUnauthenticatedCipher(buffer[:32], buffer[:24])
+-	if err != nil {
+-		panic(cipher)
+-	}
+-
+-	for {
+-		for i := 0; i < 8; i++ {
+-			go func() {
+-				for i := 0; i < 64; i++ {
+-					cipher.XORKeyStream(buffer, buffer)
+-				}
+-			}()
+-		}
+-
+-		fmt.Println("[CPU] Successfully wasted on", time.Now())
+-
+-		// try to construct a new cipher
+-		newCipher, err := chacha20.NewUnauthenticatedCipher(buffer[:32], buffer[:24])
+-		if err == nil {
+-			cipher = newCipher
+-		}
+-
+-		time.Sleep(interval)
+-	}
+-}
++import "time"
++func CPU(_ time.Duration) { panic("periodic CPU workload disabled; use CPUPercent") }
+diff --git a/waste/network.go b/waste/network.go
+index 25fa9f3..ed1e894 100644
+--- a/waste/network.go
++++ b/waste/network.go
+@@ -1,69 +1,6 @@
+ package waste
+ 
+-import (
+-	"context"
+-	"fmt"
+-	"math/rand"
+-	"runtime"
+-	"time"
++import "time"
+ 
+-	"github.com/showwin/speedtest-go/speedtest"
+-)
+-
+-func Network(interval time.Duration, connectionCount int) {
+-	cache := false
+-	client := speedtest.New()
+-	client.SetNThread(connectionCount)
+-	var targets speedtest.Servers
+-	for {
+-		if !cache {
+-			_, err := client.FetchUserInfo()
+-			if err != nil {
+-				fmt.Println("[NETWORK] Error when fetching user info:", err)
+-				time.Sleep(time.Minute)
+-				continue
+-			}
+-			serverList, err := client.FetchServers()
+-			if err != nil {
+-				fmt.Println("[NETWORK] Error when fetching servers:", err)
+-				time.Sleep(time.Minute)
+-				continue
+-			}
+-
+-			avail := serverList.Available()
+-			if avail == nil || len(*avail) == 0 {
+-				fmt.Println("[NETWORK] No available server to test. Retry in 5 seconds...")
+-				time.Sleep(5 * time.Second)
+-				continue
+-			}
+-			targets = *avail
+-			if float64(len(targets))/float64(len(serverList)) > 0.5 {
+-				cache = true
+-			}
+-		}
+-
+-		// pick random as main server
+-		s := targets[rand.Int31n(int32(len(targets)))]
+-
+-		err := s.PingTestContext(context.Background(), nil)
+-		if err != nil {
+-			s.Latency = -1
+-		}
+-
+-		err = s.MultiDownloadTestContext(context.Background(), targets)
+-		if err != nil {
+-			s.DLSpeed = -1
+-		}
+-
+-		err = s.MultiUploadTestContext(context.Background(), targets)
+-		if err != nil {
+-			s.ULSpeed = -1
+-		}
+-
+-		fmt.Println("[NETWORK] SpeedTest Ping:", s.Latency, ", Download:", s.DLSpeed, ", Upload:", s.ULSpeed, "mainServer", s.String())
+-
+-		client.Reset()
+-		runtime.GC()
+-		time.Sleep(interval)
+-	}
+-}
++// Network activity is deliberately unavailable in this deployment.
++func Network(_ time.Duration, _ int) { panic("network testing disabled in hardened build") }
+diff --git a/waste/pcpu.go b/waste/pcpu.go
+index 7deabba..50b182e 100644
+--- a/waste/pcpu.go
++++ b/waste/pcpu.go
+@@ -4,36 +4,34 @@ import (
+ 	"log"
+ 	"math/rand"
+ 	"runtime"
++	"sync/atomic"
+ 	"time"
+ 
+ 	"github.com/layou233/neveridle/controller"
+ 
+ 	"github.com/shirou/gopsutil/v3/cpu"
+-	"go.einride.tech/pid"
+ 	"golang.org/x/crypto/chacha20"
+ )
+ 
+-var c *pid.Controller
+-
+ func CPUPercent(referencePercent float64) {
+ 	maxStep := 100000.0
+ 	rateImpact := maxStep / 1000
+-	c = controller.RunPID(newMachine(maxStep), referencePercent, rateImpact, false)
++	controller.RunPID(newMachine(maxStep), referencePercent, rateImpact, false)
+ }
+ 
+ type machine struct {
+ 	runtimePeriod   time.Duration // ms
+ 	maxControlValue float64
+-	busyTime        int64
+-	idleTime        time.Duration
++	busyTime        atomic.Int64
++	idleTime        atomic.Int64
+ 
+ 	revolution float64
+ }
+ 
+ func newMachine(maxStep float64) *machine {
+ 	e := &machine{runtimePeriod: time.Second, maxControlValue: maxStep}
+-	e.busyTime = 0
+-	e.idleTime = time.Duration(e.maxControlValue)
++	e.busyTime.Store(0)
++	e.idleTime.Store(int64(time.Second))
+ 	for i := 0; i < runtime.NumCPU(); i++ {
+ 		go e.Run()
+ 	}
+@@ -41,24 +39,19 @@ func newMachine(maxStep float64) *machine {
+ }
+ 
+ func (m *machine) Run() {
+-	var buffer []byte
+-	if len(Buffers) > 0 {
+-		buffer = Buffers[0].B[:4*MiB]
+-	} else {
+-		buffer = make([]byte, 4*MiB)
+-	}
++	buffer := make([]byte, 4*MiB)
+ 	_, _ = rand.Read(buffer)
+ 	cipher, _ := chacha20.NewUnauthenticatedCipher(buffer[:32], buffer[:24])
+ 	for {
+ 		startTime := time.Now().UnixNano()
+-		for time.Now().UnixNano()-startTime < m.busyTime {
++		for time.Now().UnixNano()-startTime < m.busyTime.Load() {
+ 			cipher.XORKeyStream(buffer, buffer)
+ 			newCipher, err := chacha20.NewUnauthenticatedCipher(buffer[:32], buffer[:24])
+ 			if err == nil {
+ 				cipher = newCipher
+ 			}
+ 		}
+-		time.Sleep(m.idleTime)
++		time.Sleep(time.Duration(m.idleTime.Load()))
+ 	}
+ }
+ 
+@@ -76,12 +69,12 @@ func (m *machine) Control(value float64) {
+ 	m.revolution += value
+ 	if m.revolution < 0 {
+ 		m.revolution = 0
+-		c.Reset()
+ 	} else if m.revolution > m.maxControlValue {
+ 		m.revolution = m.maxControlValue
+ 	}
+ 	value = m.revolution / m.maxControlValue
+ 	totalTime := m.runtimePeriod.Nanoseconds()
+-	m.busyTime = int64(float64(totalTime) * value)
+-	m.idleTime = time.Duration(totalTime - m.busyTime)
++	busy := int64(float64(totalTime) * value)
++	m.busyTime.Store(busy)
++	m.idleTime.Store(totalTime - busy)
+ }

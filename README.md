@@ -1,5 +1,7 @@
 # NeverIdle
 
+> 本 fork 提供无网络测速的加固版，安装方式、资源占用及验证限制请先阅读 [README-HARDENED.md](README-HARDENED.md)。下文保留上游说明，其中的一键安装链接指向上游，不会安装本 fork 的加固版。
+
 [**Español**](README_ES.md) | [**English**](README_en.md) | **简体中文**
 
 *我喜欢你，但别删我机，好么？*
